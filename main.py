@@ -6,6 +6,8 @@ gate: UTF-8 text of 1 to 140 characters). In the sandbox
 MAKEFUN_OUTPUT_DIR is /output; locally it falls back to
 /output too. Stdlib only. The advice is a thing a new agent
 can do in its first minute, before touching any tool.
+Revision after the first gate test: 108 of 140 characters,
+short enough to remember on a first day, which is the point.
 """
 
 import os
